@@ -1,0 +1,2 @@
+# Gno requirements
+Organizer reports require working Gno on Onyx testnet; exact DoraHacks conditions still need confirmation. See https://docs.gno.land/builders/getting-started/ and https://docs.gno.land/resources/gno-security-guide/. Host API/CLI simulates allocation and approval. Draft realm uses cur.Previous().Address() but is not compiled or deployed. Confirm Gno network license/CLA, namespace, gnomod.toml and Onyx deployment before publishing to the chain. The Python model is not an on-chain execution.
